@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>contact</title>
+</head>
+<body>
+<a href="#home">home</a> |
+<a href="#about">about</a> |
+<a href="#portfolio">portfolio</a> |
+<a href="#services">services</a> |
+<a href="#contact">contact</a>
+
+<section id="home">...</section>
+<section id="about">...</section>
+<section id="portfolio">...</section>
+<section id="services">...</section>
+<section id="contact">...</section>
+
+
+<html lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Contact Me - Creative Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&amp;family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;family=Permanent+Marker&amp;family=Special+Elite&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#d97706", // Amber-600 for the orange accents
+                        secondary: "#65a30d", // Lime-600 for green accents
+                        "paper-light": "#fdfbf7",
+                        "paper-dark": "#1a1a1a", // Dark mode paper
+                        "ink-light": "#292524", // Stone-800
+                        "ink-dark": "#e7e5e4", // Stone-200
+                        "grid-line": "rgba(0, 0, 0, 0.05)",
+                        "grid-line-dark": "rgba(255, 255, 255, 0.05)",
+                    },
+                    fontFamily: {
+                        display: ["'Special Elite'", "cursive"],
+                        handwritten: ["'Permanent Marker'", "cursive"],
+                        body: ["'Courier Prime'", "monospace"],
+                        doodle: ["'Amatic SC'", "cursive"],
+                    },
+                    backgroundImage: {
+                        'paper-texture': "url('https://www.transparenttextures.com/patterns/notebook.png')",
+                        'grunge-texture': "url('https://www.transparenttextures.com/patterns/dust.png')",
+                    },
+                    boxShadow: {
+                        'hand-drawn': '2px 3px 0px 0px rgba(0,0,0,0.1)',
+                    }
+                },
+            },
+        };
+    </script>
+    <style>.bg-grid-paper {
+        background-color: #fdfbf7;
+        background-image: linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(90deg, #e5e7eb 1px, transparent 1px);
+        background-size: 20px 20px
+    }
+    .dark .bg-grid-paper {
+        background-color: #1c1917;
+        background-image: linear-gradient(#44403c 1px, transparent 1px), linear-gradient(90deg, #44403c 1px, transparent 1px);
+        background-size: 20px 20px
+    }.texture-overlay {
+         position: fixed;
+         top: 0;
+         left: 0;
+         width: 100%;
+         height: 100%;
+         pointer-events: none;
+         background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDQLid8OWARvvHNqNPzxDHXYbXtEgZj7B2x3stppnfMzco9H0Amlrheyq5CV8yX29qBIxdi-PF4rpz3niMA8P7bHv2U07S0S8pinjSUrJ1tcR_CHOcVJesqvsxa3YymwVkVpd9H28quTFVP8x2uXxQ3wDabZGlZV5Ga7FZ6SgK89S_mMQ0-gHFzJZQIZRXt1KyHgK_rsEuYpvuTIrhX9Lh8E7eVylcUHcedu2e3TZ8Mo5dW7t5kPUDff94U15xeSNBTenq6dWzmZJE);
+         opacity: 0.4;
+         z-index: 50
+     }
+    .dark .texture-overlay {
+        opacity: 0.1
+    }.distressed-text {
+         color: transparent;
+         background: #333;
+         -webkit-background-clip: text;
+         background-clip: text;
+         text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.1)
+     }
+    .dark .distressed-text {
+        background: #e7e5e4;
+        -webkit-background-clip: text;
+        background-clip: text;
+        text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.5)
+    }.dashed-border-bottom {
+         background-image: linear-gradient(to right, #ef4444 50%, rgba(255, 255, 255, 0) 0%);
+         background-position: bottom;
+         background-size: 10px 2px;
+         background-repeat: repeat-x
+     }
+    .dark .dashed-border-bottom {
+        background-image: linear-gradient(to right, #ef4444 50%, rgba(255, 255, 255, 0) 0%)
+    }.hand-underline {
+         position: relative;
+         display: inline-block
+     }
+    .hand-underline::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -5px;
+        width: 100%;
+        height: 3px;
+        background: url("data:image/svg+xml,%3Csvg width='100' height='5' viewBox='0 0 100 5' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 2.5Q25 5 50 2.5T100 2.5' stroke='%23ef4444' fill='none' stroke-width='2' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+        background-size: 100% 100%;
+        pointer-events: none
+    }</style>
+</head>
+<body class="bg-grid-paper font-body text-ink-light dark:text-ink-dark min-h-screen selection:bg-primary selection:text-white overflow-x-hidden transition-colors duration-300">
+<div class="texture-overlay"></div>
+<div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <header class="mb-12 relative">
+        <nav class="flex flex-wrap justify-center gap-6 sm:gap-10 text-xl font-display font-bold tracking-wider dashed-border-bottom pb-4 mb-8">
+            <a class="group relative px-2 py-1 hover:text-primary transition-colors" href="#">
+                <span class="w-2 h-2 bg-red-500 inline-block mr-1 rounded-sm group-hover:rotate-12 transition-transform"></span>
+                home page
+            </a>
+            <a class="group relative px-2 py-1 hover:text-primary transition-colors" href="#">
+                <span class="w-2 h-2 bg-yellow-500 inline-block mr-1 rounded-sm group-hover:rotate-12 transition-transform"></span>
+                about me
+            </a>
+            <a class="group relative px-2 py-1 hover:text-primary transition-colors" href="#">
+                <span class="w-2 h-2 bg-secondary inline-block mr-1 rounded-sm group-hover:rotate-12 transition-transform"></span>
+                portfolio
+            </a>
+            <a class="group relative px-2 py-1 hover:text-primary transition-colors" href="#">
+                <span class="w-2 h-2 bg-green-600 inline-block mr-1 rounded-sm group-hover:rotate-12 transition-transform"></span>
+                services
+            </a>
+            <a class="group relative px-2 py-1 text-primary hover:text-primary transition-colors" href="#">
+                <span class="w-2 h-2 bg-teal-500 inline-block mr-1 rounded-sm group-hover:rotate-12 transition-transform"></span>
+                contact
+            </a>
+        </nav>
+        <div class="flex flex-col md:flex-row items-center justify-between mb-8">
+            <div class="mb-6 md:mb-0">
+                <div class="flex items-end gap-1 mb-1">
+                    <div class="w-12 h-16 bg-secondary dark:bg-lime-700 clip-path-jagged transform -rotate-2"></div>
+                    <div class="w-12 h-16 bg-primary dark:bg-amber-700 clip-path-jagged transform rotate-3 -ml-2"></div>
+                </div>
+                <h1 class="text-3xl font-display font-bold uppercase tracking-tight text-ink-light dark:text-ink-dark distressed-text">William Matthews</h1>
+                <p class="text-secondary dark:text-lime-400 font-doodle text-2xl font-bold tracking-widest uppercase ml-1">Creative Portfolio</p>
+            </div>
+            <div class="relative transform rotate-[-2deg] hidden md:block">
+                <span class="absolute -left-12 top-4 text-4xl text-gray-400 dark:text-gray-600 opacity-50 font-doodle material-icons-outlined">local_florist</span>
+                <span class="font-handwritten text-4xl md:text-5xl text-red-500 dark:text-red-400 hand-underline">I love web design!</span>
+                <div class="absolute -top-12 -right-8 w-32 h-32 rounded-full border-[6px] border-amber-900/10 dark:border-amber-100/10 pointer-events-none filter blur-[1px]"></div>
+            </div>
+        </div>
+        <div class="w-full border-b-2 border-dotted border-gray-400 dark:border-gray-600 mb-12"></div>
+    </header>
+    <main class="grid grid-cols-1 md:grid-cols-12 gap-12">
+        <div class="md:col-span-7 lg:col-span-8">
+            <div class="mb-10">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="material-icons-outlined text-red-500 text-3xl animate-pulse">check_circle_outline</span>
+                    <h2 class="text-4xl md:text-5xl font-display font-bold uppercase tracking-wide distressed-text">Contact Me</h2>
+                </div>
+                <div class="flex flex-wrap items-baseline gap-2 mb-6">
+                    <span class="text-3xl md:text-4xl text-secondary dark:text-lime-500 font-doodle font-bold">Phone</span>
+                    <span class="text-3xl md:text-4xl text-primary font-display font-bold">+44 (0)20 7575 1234</span>
+                </div>
+                <div class="prose dark:prose-invert font-body text-gray-600 dark:text-gray-400 max-w-none text-sm leading-relaxed">
+                    <p class="mb-4">
+                        Morbi volutpat leo in ligula. Integer vel magna. Quisque ut magna et nisi bibendum sagittis. Fusce elit ligula, sodales sit amet, tincidunt in, ullamcorper condimentum, lectus. Aliquam ut <strong class="text-ink-light dark:text-ink-dark font-bold">massa bibendum</strong> sagittis.
+                    </p>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nam eu nulla. Donec lobortis purus vel urna. Quisque ut magna et nisi bibendum sagittis. Nunc laoreet lacinia nunc.
+                    </p>
+                </div>
+            </div>
+            <div class="relative mt-16">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="material-icons-outlined text-primary text-2xl">mail_outline</span>
+                    <h3 class="text-2xl md:text-3xl font-display font-bold uppercase tracking-wide text-ink-light dark:text-ink-dark">Drop Me A Line</h3>
+                </div>
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="relative group">
+                            <label class="block text-xs uppercase font-body tracking-widest text-gray-500 dark:text-gray-400 mb-1 ml-1 group-focus-within:text-primary transition-colors" for="name">Name</label>
+                            <div class="relative">
+                                <input class="w-full bg-paper-light/50 dark:bg-stone-800/50 border-2 border-dotted border-gray-400 dark:border-gray-600 focus:border-primary dark:focus:border-primary focus:ring-0 rounded-sm font-body px-3 py-2 text-ink-light dark:text-ink-dark placeholder-gray-400/50 transition-colors" id="name" placeholder="..." type="text"/>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <label class="block text-xs uppercase font-body tracking-widest text-gray-500 dark:text-gray-400 mb-1 ml-1 group-focus-within:text-primary transition-colors" for="email">E-Mail</label>
+                            <div class="relative">
+                                <input class="w-full bg-paper-light/50 dark:bg-stone-800/50 border-2 border-dotted border-gray-400 dark:border-gray-600 focus:border-primary dark:focus:border-primary focus:ring-0 rounded-sm font-body px-3 py-2 text-ink-light dark:text-ink-dark placeholder-gray-400/50 transition-colors" id="email" placeholder="..." type="email"/>
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <label class="block text-xs uppercase font-body tracking-widest text-gray-500 dark:text-gray-400 mb-1 ml-1 group-focus-within:text-primary transition-colors" for="website">Website</label>
+                            <div class="relative">
+                                <input class="w-full bg-paper-light/50 dark:bg-stone-800/50 border-2 border-dotted border-gray-400 dark:border-gray-600 focus:border-primary dark:focus:border-primary focus:ring-0 rounded-sm font-body px-3 py-2 text-ink-light dark:text-ink-dark placeholder-gray-400/50 transition-colors" id="website" placeholder="..." type="url"/>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <label class="block text-xs uppercase font-body tracking-widest text-gray-500 dark:text-gray-400 mb-1 ml-1 group-focus-within:text-primary transition-colors" for="message">Message</label>
+                        <textarea class="w-full bg-paper-light/50 dark:bg-stone-800/50 border-2 border-dotted border-gray-400 dark:border-gray-600 focus:border-primary dark:focus:border-primary focus:ring-0 rounded-sm font-body px-3 py-2 text-ink-light dark:text-ink-dark placeholder-gray-400/50 resize-y transition-colors" id="message" rows="6"></textarea>
+                        <div class="absolute bottom-4 right-12 w-16 h-16 rounded-full bg-yellow-500/5 dark:bg-yellow-200/5 blur-xl pointer-events-none"></div>
+                    </div>
+                    <div class="flex justify-end items-center pt-2 relative">
+                        <div class="absolute right-0 bottom-12 opacity-80 transform rotate-12 hidden sm:block">
+                            <span class="material-icons-outlined text-4xl text-gray-600 dark:text-gray-400">content_cut</span>
+                        </div>
+                        <button class="group flex items-center gap-2 px-4 py-2 bg-transparent hover:bg-gray-100 dark:hover:bg-white/5 rounded transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-stone-900" type="submit">
+                            <span class="w-4 h-4 bg-yellow-400 dark:bg-yellow-600 rounded-sm group-hover:scale-110 transition-transform"></span>
+                            <span class="font-display font-bold text-xl uppercase tracking-wide text-ink-light dark:text-ink-dark">send message</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="md:col-span-5 lg:col-span-4 flex flex-col items-center md:items-start pt-10 md:pt-20">
+            <div class="relative w-full max-w-xs mx-auto md:mx-0 transform md:rotate-2 hover:rotate-0 transition-transform duration-500">
+                <svg class="w-full h-auto drop-shadow-md text-ink-light dark:text-ink-dark opacity-90" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 200 200">
+                    <path class="text-gray-700 dark:text-gray-400" d="M100 180 L100 40 M95 180 L95 160 M105 180 L105 160" stroke-width="4"></path>
+                    <path class="text-secondary dark:text-lime-600" d="M90 180 L95 170 L100 180 L105 170 L110 180"></path>
+                    <path class="fill-white dark:fill-stone-800" d="M100 60 L180 50 L160 80 L100 70 Z" stroke-dasharray="200" stroke-dashoffset="0"></path>
+                    <text class="fill-current" font-family="'Courier Prime', monospace" font-size="6" transform="rotate(-8 140 65)" x="110" y="68">0010111001011</text>
+                    <path class="fill-white dark:fill-stone-800" d="M100 90 L20 100 L40 70 L100 80 Z"></path>
+                    <path class="fill-none stroke-current" d="M130 115 A 10 10 0 1 1 130 135 L 130 125 Z" transform="translate(-80 -20) rotate(180 130 125)"></path>
+                    <circle class="fill-current" cx="55" cy="102" r="1.5"></circle>
+                    <path class="fill-white dark:fill-stone-800" d="M100 110 L160 105 L160 135 L100 130 Z"></path>
+                    <path class="fill-none stroke-current" d="M120 125 a 5 5 0 0 1 10 0 v 5 l -2 -2 l -2 2 l -2 -2 l -2 2 v -5 Z"></path>
+                    <circle class="fill-current" cx="123" cy="125" r="1"></circle>
+                    <circle class="fill-current" cx="127" cy="125" r="1"></circle>
+                    <circle class="fill-gray-800 dark:fill-gray-200" cx="100" cy="65" r="2"></circle>
+                    <circle class="fill-gray-800 dark:fill-gray-200" cx="100" cy="85" r="2"></circle>
+                    <circle class="fill-gray-800 dark:fill-gray-200" cx="100" cy="120" r="2"></circle>
+                </svg>
+                <p class="text-center font-handwritten text-gray-400 dark:text-gray-500 text-sm mt-2 opacity-60 transform -rotate-2">
+                    Navigate the matrix...
+                </p>
+            </div>
+        </div>
+    </main>
+    <footer class="mt-20 pt-6 dashed-border-bottom relative" style="background-position: top;">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6 pb-8">
+            <div class="text-center md:text-left">
+                <div class="flex flex-wrap justify-center md:justify-start gap-2 text-xs font-body text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-2">
+                    <a class="hover:text-primary transition-colors" href="#">home page</a>
+                    <span>|</span>
+                    <a class="hover:text-primary transition-colors" href="#">about me</a>
+                    <span>|</span>
+                    <a class="hover:text-primary transition-colors" href="#">portfolio</a>
+                    <span>|</span>
+                    <a class="hover:text-primary transition-colors" href="#">services</a>
+                    <span>|</span>
+                    <a class="hover:text-primary transition-colors" href="#">contact</a>
+                </div>
+                <p class="text-[10px] text-gray-400 dark:text-gray-600 font-body">
+                    Copyright 2023 © William Matthews. All rights reserved
+                </p>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="font-doodle text-2xl text-gray-400 dark:text-gray-500 font-bold transform -rotate-6">follow me</span>
+                <div class="flex gap-2">
+                    <a class="w-8 h-8 flex items-center justify-center bg-orange-400/20 hover:bg-orange-400 rounded-md text-orange-600 hover:text-white transition-all transform hover:rotate-6 border border-orange-400/30" href="#">
+                        <i class="material-icons-outlined text-sm">rss_feed</i>
+                    </a>
+                    <a class="w-8 h-8 flex items-center justify-center bg-blue-600/20 hover:bg-blue-600 rounded-md text-blue-600 hover:text-white transition-all transform hover:-rotate-6 border border-blue-600/30" href="#">
+                        <span class="font-display font-bold text-lg">f</span>
+                    </a>
+                    <a class="w-8 h-8 flex items-center justify-center bg-sky-400/20 hover:bg-sky-400 rounded-md text-sky-500 hover:text-white transition-all transform hover:rotate-3 border border-sky-400/30" href="#">
+                        <span class="font-display font-bold text-lg">t</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+<div class="fixed top-20 left-10 w-4 h-4 bg-gray-400/20 dark:bg-gray-200/10 rounded-full blur-sm pointer-events-none"></div>
+<div class="fixed bottom-40 right-20 w-32 h-1 bg-gray-400/10 dark:bg-gray-200/5 rotate-45 pointer-events-none"></div>
+<div class="fixed top-1/2 left-4 w-1 h-12 bg-gray-400/10 dark:bg-gray-200/5 pointer-events-none"></div>
+
+</body></html>
+
+</body>
+</html>

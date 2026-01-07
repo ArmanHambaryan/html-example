@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>about me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#home">home page</a> |
+<a href="#about">about me</a> |
+<a href="#portfolio">portfolio</a> |
+<a href="#services">services</a> |
+<a href="#contact">contact</a>
+
+<section id="home">...</section>
+<section id="about">...</section>
+<section id="portfolio">...</section>
+<section id="services">...</section>
+<section id="contact">...</section>
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>William Matthews - Creative Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&amp;family=Patrick+Hand&amp;family=Cabin+Sketch:wght@400;700&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#e65100", // Burnt orange for accents
+                        "background-light": "#fdfbf7", // Paper off-white
+                        "background-dark": "#1a1816", // Dark charcoal for dark mode
+                        "paper-grid": "#e0e0e0",
+                        "paper-grid-dark": "#333333",
+                        "text-ink": "#2c2c2c",
+                        "text-ink-dark": "#dcdcdc",
+                        "accent-green": "#7cb342",
+                    },
+                    fontFamily: {
+                        display: ['"Cabin Sketch"', 'cursive'], // For headings
+                        body: ['"Open Sans"', 'sans-serif'], // For main text
+                        hand: ['"Patrick Hand"', 'cursive'], // For handwritten notes
+                        typewriter: ['"Special Elite"', 'monospace'], // For gritty details
+                    },
+                    backgroundImage: {
+                        'grid-paper': "linear-gradient(#cfd8dc 1px, transparent 1px), linear-gradient(90deg, #cfd8dc 1px, transparent 1px)",
+                        'grid-paper-dark': "linear-gradient(#333 1px, transparent 1px), linear-gradient(90deg, #333 1px, transparent 1px)",
+                        'coffee-stain': "radial-gradient(circle, transparent 40%, rgba(139, 69, 19, 0.1) 45%, rgba(139, 69, 19, 0.2) 50%, transparent 60%)",
+                    },
+                    backgroundSize: {
+                        'grid-20': '20px 20px',
+                    },
+                    boxShadow: {
+                        'sketch': '2px 2px 0px rgba(0,0,0,0.1)',
+                        'photo': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06), 5px 5px 15px rgba(0,0,0,0.15)',
+                    }
+                },
+            },
+        };
+    </script>
+    <style>.texture-overlay {
+        background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuD3Wa7U582A0Qs6NAEoWUJLlat1DltLwpHRxbQVNXnih4WxmzYjGHPkATp1Ime5r0lvZgXO10YisySDOvwT_F4IrVLZwgwLoIG2KuXvFg-EtNdqIQSWBU1HSQMa8gVc9Bw0hhVyAMNWqUnhRKMbkfG_LXwTnEy772ru4rdq-N9SLjXWGBr0-HIcU-SuYoWWXFlOVHSYJMohMRnuo4D7FFKFDgWSNPyymcgpLC5dmymGhQS0RfPnt1FlqNNjwJwysI2TNHZ9gYoNFw);
+        pointer-events: none
+    }
+    .paper-rip {
+        clip-path: polygon(0% 0%, 100% 0%, 100% 98%, 98% 99%, 96% 98%, 94% 99%, 92% 98%, 90% 99%, 88% 98%, 86% 99%, 84% 98%, 82% 99%, 80% 98%, 78% 99%, 76% 98%, 74% 99%, 72% 98%, 70% 99%, 68% 98%, 66% 99%, 64% 98%, 62% 99%, 60% 98%, 58% 99%, 56% 98%, 54% 99%, 52% 98%, 50% 99%, 48% 98%, 46% 99%, 44% 98%, 42% 99%, 40% 98%, 38% 99%, 36% 98%, 34% 99%, 32% 98%, 30% 99%, 28% 98%, 26% 99%, 24% 98%, 22% 99%, 20% 98%, 18% 99%, 16% 98%, 14% 99%, 12% 98%, 10% 99%, 8% 98%, 6% 99%, 4% 98%, 2% 99%, 0% 98%)
+    }
+    .stitched-line {
+        border-bottom: 2px dashed #ff5722;
+        position: relative
+    }
+    .tape-effect {
+        background-color: rgba(255, 255, 255, 0.4);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+        transform: rotate(-2deg);
+        backdrop-filter: blur(1px)
+    }.nav-link:hover::after {
+         content: "";
+         position: absolute;
+         left: 0;
+         bottom: -5px;
+         width: 100%;
+         height: 3px;
+         background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M0 5 Q 10 10, 20 5 T 40 5 T 60 5 T 80 5 T 100 5' stroke='%23ff5722' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+         background-size: cover
+     }</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen relative overflow-x-hidden font-body text-text-ink dark:text-text-ink-dark transition-colors duration-300">
+<div class="fixed inset-0 bg-grid-20 bg-grid-paper dark:bg-grid-paper-dark opacity-60 pointer-events-none z-0"></div>
+<div class="fixed inset-0 texture-overlay z-0 mix-blend-multiply dark:mix-blend-overlay"></div>
+<div class="absolute top-0 right-0 w-[400px] h-[400px] bg-coffee-stain opacity-30 dark:opacity-10 pointer-events-none z-0 transform rotate-45 translate-x-20 -translate-y-20"></div>
+<div class="relative z-10 max-w-5xl mx-auto px-6 py-8">
+    <header class="mb-12 relative">
+        <nav class="flex flex-wrap justify-center md:justify-between items-center py-4 border-b-2 border-dashed border-red-300 dark:border-red-900 mb-8">
+            <ul class="flex flex-wrap justify-center gap-6 w-full md:w-auto font-display text-2xl tracking-wide text-gray-700 dark:text-gray-300">
+                <li class="relative group">
+                    <a class="nav-link relative block px-2 hover:text-primary transition-colors" href="#"><span class="text-primary text-3xl align-middle">.</span>home page</a>
+                </li>
+                <li class="relative group">
+                    <a class="nav-link relative block px-2 hover:text-primary transition-colors text-black dark:text-white font-bold" href="#"><span class="text-primary text-3xl align-middle">.</span>about me</a>
+                </li>
+                <li class="relative group">
+                    <a class="nav-link relative block px-2 hover:text-primary transition-colors" href="#"><span class="text-primary text-3xl align-middle">.</span>portfolio</a>
+                </li>
+                <li class="relative group">
+                    <a class="nav-link relative block px-2 hover:text-primary transition-colors" href="#"><span class="text-primary text-3xl align-middle">.</span>services</a>
+                </li>
+                <li class="relative group">
+                    <a class="nav-link relative block px-2 hover:text-primary transition-colors" href="#"><span class="text-primary text-3xl align-middle">.</span>contact</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="flex flex-col md:flex-row items-center justify-between">
+            <div class="text-center md:text-left mb-6 md:mb-0 transform -rotate-1">
+                <div class="inline-block relative p-4 bg-white/50 dark:bg-black/20 backdrop-blur-sm border-2 border-dashed border-gray-400 dark:border-gray-600 rounded-sm shadow-sketch">
+                    <div class="flex justify-center mb-2">
+                        <div class="w-12 h-10 bg-green-700/80 dark:bg-green-600/80 skew-x-12 mr-1 relative overflow-hidden">
+                            <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0IiBoZWlnaHQ9IjQiPgo8cmVjdCB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9IjAuMSIvPgo8L3N2Zz4=')]"></div>
+                        </div>
+                        <div class="w-12 h-10 bg-primary/90 skew-x-12 relative overflow-hidden">
+                            <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0IiBoZWlnaHQ9IjQiPgo8cmVjdCB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9IjAuMSIvPgo8L3N2Zz4=')]"></div>
+                        </div>
+                    </div>
+                    <h1 class="font-typewriter font-bold text-2xl uppercase tracking-tighter text-gray-800 dark:text-gray-100 leading-none">William Matthews</h1>
+                    <p class="font-display text-accent-green dark:text-green-400 text-lg tracking-widest text-center mt-1">Creative Portfolio</p>
+                </div>
+            </div>
+            <div class="font-hand text-4xl md:text-5xl text-red-500 transform -rotate-2 relative">
+                <span class="absolute -left-12 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500 text-6xl opacity-50 font-display">→</span>
+                I love web design!
+                <div class="absolute -bottom-2 left-0 w-full h-1 bg-red-400/50 rounded-full blur-[1px]"></div>
+            </div>
+        </div>
+        <div class="w-full border-b border-dotted border-gray-400 dark:border-gray-600 mt-8 mb-12"></div>
+    </header>
+    <main class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
+        <div class="md:col-span-4 relative">
+            <div class="border-2 border-dashed border-gray-400 dark:border-gray-500 p-2 bg-white dark:bg-stone-800 shadow-photo transform rotate-1">
+                <div class="relative overflow-hidden grayscale hover:grayscale-0 transition-all duration-500 ease-in-out">
+                    <img alt="Artistic portrait sketch of a man looking upwards" class="w-full h-auto object-cover opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1y1A51ArIGL9cbdBb34qlHLxEXGLSdtGQstxajgzTaDWAn7ZQAH7Lo9cfbVn3g7J5AyI8KX0uYABLF1UCL0IH7EXmr5znzwocz0thX6BFrt0_dCNik3mAhvpflH7ibyDGfl9TifgXKFtTjv8TFvnSyOoSgTgJXq3WneA_vAb_4snhczZwTsb3JhWhHM8X-DKuEdjdM0gZdZUCm2kz2XUMONcXW77KZwsY-6B2picv3JRNNxOlqRc2vmtSE-oELWdR797OwAbHOw"/>
+                    <div class="absolute inset-0 bg-yellow-100/20 dark:bg-yellow-900/10 mix-blend-multiply pointer-events-none"></div>
+                </div>
+            </div>
+            <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-8 bg-yellow-100/50 dark:bg-white/10 backdrop-blur-sm shadow-sm transform -rotate-1 z-20"></div>
+            <div class="absolute -bottom-8 -left-4 w-16 h-16 opacity-60 hidden md:block">
+                <svg class="text-gray-400 dark:text-gray-500 w-full h-full" fill="none" stroke="currentColor" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="40" stroke-dasharray="4 4" stroke-width="1"></circle>
+                </svg>
+            </div>
+        </div>
+        <div class="md:col-span-8">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="material-icons text-red-500 text-4xl animate-pulse">check_circle_outline</span>
+                <h2 class="font-typewriter font-bold text-4xl md:text-5xl text-gray-800 dark:text-gray-100 uppercase tracking-tight" style="text-shadow: 2px 2px 0px rgba(0,0,0,0.1);">About Me</h2>
+            </div>
+            <div class="prose prose-lg dark:prose-invert max-w-none font-body">
+                <h3 class="font-hand text-2xl text-accent-green dark:text-green-400 font-bold border-b border-accent-green/30 inline-block mb-4 pb-1">
+                    Creating digital experiences with passion &amp; precision.
+                </h3>
+                <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-6">
+                    Morbi volutpat leo in ligula. Integer vel magna. Quisque ut magna et nisi bibendum sagittis. Fusce elit ligula, sodales sit amet, tincidunt in, ullamcorper condimentum, lectus. Aliquam ut <strong class="text-black dark:text-white font-bold bg-yellow-100 dark:bg-yellow-900/30 px-1">massa bibendum</strong> sagittis.
+                </p>
+                <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                    Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nam eu nulla. Donec lobortis purus vel urna. Nunc laoreet lacinia nunc. In volutpat sodales ipsum. Sed vestibulum. Integer in ante.
+                </p>
+            </div>
+        </div>
+    </main>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20 relative">
+        <div class="hidden md:block absolute top-0 bottom-0 left-1/2 w-px border-l border-dashed border-gray-300 dark:border-gray-600 transform -translate-x-1/2"></div>
+        <div>
+            <div class="flex items-center gap-3 mb-6">
+                <span class="material-icons text-orange-400 text-3xl">school</span>
+                <h2 class="font-typewriter font-bold text-3xl text-gray-700 dark:text-gray-200 uppercase tracking-tight shadow-sm">Education</h2>
+            </div>
+            <blockquote class="font-hand text-xl text-accent-green dark:text-green-400 mb-8 pl-4 border-l-4 border-accent-green/50 italic">
+                "Lorem ipsum dolor sit amet, elit. Aenean augue pede"
+            </blockquote>
+            <ul class="space-y-6">
+                <li class="relative pl-4 border-l-2 border-gray-300 dark:border-gray-700 hover:border-primary transition-colors">
+                    <h4 class="font-bold text-gray-800 dark:text-gray-100">Morbi volutpat leo in ligula.</h4>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Integer vel magna.</p>
+                </li>
+                <li class="relative pl-4 border-l-2 border-gray-300 dark:border-gray-700 hover:border-primary transition-colors">
+                    <h4 class="font-bold text-gray-800 dark:text-gray-100">Fusce elit ligula, <span class="font-normal text-gray-600 dark:text-gray-400">sodales sit amet, tincidunt in,</span></h4>
+                </li>
+                <li class="relative pl-4 border-l-2 border-gray-300 dark:border-gray-700 hover:border-primary transition-colors">
+                    <h4 class="font-bold text-gray-800 dark:text-gray-100">Lobortis purus vel urna. <span class="font-normal text-gray-600 dark:text-gray-400">Nunc laoreet lacinia nunc.</span></h4>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <div class="flex items-center gap-3 mb-6">
+                <span class="material-icons text-green-600 text-3xl">brush</span>
+                <h2 class="font-typewriter font-bold text-3xl text-gray-700 dark:text-gray-200 uppercase tracking-tight shadow-sm">Design Experience</h2>
+            </div>
+            <p class="text-gray-600 dark:text-gray-300 mb-8 text-sm">
+                Morbi volutpat leo in ligula. <strong>Integer vel magna.</strong> Quisque ut magna et nisi bibendum sagittis. Fusce elit ligula, sodales sit amet, tincidunt in, ullamcorper.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-6 gap-x-4">
+                <div class="group">
+                    <h4 class="font-hand font-bold text-xl text-accent-green dark:text-green-400 border-b border-gray-200 dark:border-gray-700 pb-1 mb-1 group-hover:text-primary transition-colors">Head Designer</h4>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 font-typewriter">Lorem Ipsum Design</p>
+                </div>
+                <div class="group">
+                    <h4 class="font-hand font-bold text-xl text-accent-green dark:text-green-400 border-b border-gray-200 dark:border-gray-700 pb-1 mb-1 group-hover:text-primary transition-colors">Flash Interface</h4>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 font-typewriter">Morbi Media</p>
+                </div>
+                <div class="group">
+                    <h4 class="font-hand font-bold text-xl text-accent-green dark:text-green-400 border-b border-gray-200 dark:border-gray-700 pb-1 mb-1 group-hover:text-primary transition-colors">Art Editor</h4>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 font-typewriter">Dolores Media</p>
+                </div>
+                <div class="group">
+                    <h4 class="font-hand font-bold text-xl text-accent-green dark:text-green-400 border-b border-gray-200 dark:border-gray-700 pb-1 mb-1 group-hover:text-primary transition-colors">Web Designer</h4>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 font-typewriter">Integer NetServices</p>
+                </div>
+                <div class="group">
+                    <h4 class="font-hand font-bold text-xl text-accent-green dark:text-green-400 border-b border-gray-200 dark:border-gray-700 pb-1 mb-1 group-hover:text-primary transition-colors">User Interface</h4>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 font-typewriter">Designer Bibendum</p>
+                </div>
+                <div class="group">
+                    <h4 class="font-hand font-bold text-xl text-accent-green dark:text-green-400 border-b border-gray-200 dark:border-gray-700 pb-1 mb-1 group-hover:text-primary transition-colors">Graphic Designer</h4>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 font-typewriter">Magna Innovative</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="mt-12 pt-6 relative stitched-line pb-12">
+        <div class="absolute right-0 -top-6 text-gray-600 dark:text-gray-400 transform rotate-12 z-10">
+            <span class="material-icons text-5xl">content_cut</span>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between items-end gap-6">
+            <div class="text-xs text-gray-500 dark:text-gray-400 font-typewriter w-full md:w-auto text-center md:text-left">
+                <div class="mb-2 space-x-2">
+                    <a class="hover:text-primary transition-colors" href="#">home page</a> |
+                    <a class="hover:text-primary transition-colors" href="#">about me</a> |
+                    <a class="hover:text-primary transition-colors" href="#">portfolio</a> |
+                    <a class="hover:text-primary transition-colors" href="#">services</a> |
+                    <a class="hover:text-primary transition-colors" href="#">contact</a>
+                </div>
+                <p>Copyright 2024 © William Matthews. All rights reserved.</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="font-hand text-2xl text-gray-400 dark:text-gray-500 transform -rotate-6">follow me</span>
+                <div class="flex gap-2">
+                    <a class="w-8 h-8 flex items-center justify-center bg-orange-400 text-white rounded hover:bg-orange-500 transition-colors shadow-sm" href="#">
+                        <span class="material-icons text-sm">rss_feed</span>
+                    </a>
+                    <a class="w-8 h-8 flex items-center justify-center bg-blue-600 text-white rounded hover:bg-blue-700 transition-colors shadow-sm" href="#">
+                        <span class="font-bold text-lg font-serif">f</span>
+                    </a>
+                    <a class="w-8 h-8 flex items-center justify-center bg-sky-400 text-white rounded hover:bg-sky-500 transition-colors shadow-sm" href="#">
+                        <span class="font-bold text-lg font-serif">t</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+<div class="fixed bottom-10 left-10 hidden xl:block transform rotate-6 z-50">
+    <div class="w-32 h-32 bg-yellow-200 dark:bg-yellow-800 shadow-photo flex items-center justify-center p-4 text-center font-hand text-gray-800 dark:text-yellow-100">
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-12 h-4 bg-red-400/30 rotate-3"></div>
+        Hire me for your next project!
+    </div>
+</div>
+
+</body></html>
+
+</body>
+
+</html>

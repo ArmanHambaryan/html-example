@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>home page</title>
+</head>
+<body>
+
+<a href="#home">home page</a> |
+<a href="#about">about me</a> |
+<a href="#portfolio">portfolio</a> |
+<a href="#services">services</a> |
+<a href="#contact">contact</a>
+
+<section id="home">...</section>
+<section id="about">...</section>
+<section id="portfolio">...</section>
+<section id="services">...</section>
+<section id="contact">...</section>
+
+<html lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>William Matthews - Creative Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&amp;family=Patrick+Hand&amp;family=Permanent+Marker&amp;family=Rock+Salt&amp;family=Amatic+SC:wght@700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#D35400", // Rustic orange/brown for accents
+                        secondary: "#7DCEA0", // Vintage green
+                        "background-light": "#FDFBF7", // Cream paper
+                        "background-dark": "#2C2C2C", // Dark chalkboard/paper
+                        "paper-grid": "#E5E7EB", // Light grid lines
+                        "paper-grid-dark": "#444444", // Dark grid lines
+                        "text-ink": "#2D3436", // Dark ink color
+                        "text-ink-light": "#E0E0E0", // Light ink for dark mode
+                    },
+                    fontFamily: {
+                        'sketch': ['"Patrick Hand"', 'cursive'],
+                        'grunge': ['"Special Elite"', 'cursive'],
+                        'marker': ['"Permanent Marker"', 'cursive'],
+                        'script': ['"Rock Salt"', 'cursive'],
+                        'hand': ['"Amatic SC"', 'cursive'],
+                    },
+                    backgroundImage: {
+                        'paper-texture': "url('https://www.transparenttextures.com/patterns/graphy.png')",
+                        'paper-texture-dark': "url('https://www.transparenttextures.com/patterns/dark-matter.png')", // Subtle dark texture
+                        'coffee-stain': "radial-gradient(circle, rgba(139,69,19,0.1) 0%, rgba(139,69,19,0) 70%)",
+                    },
+                    boxShadow: {
+                        'sketch': '2px 2px 0px 0px rgba(0,0,0,0.1)',
+                    }
+                },
+            },
+        };
+    </script>
+    <style>.dotted-border {
+        border: 2px dashed #ccc;
+    }
+    .rugged-edge {
+        clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 98% 99%, 96% 100%, 94% 99%, 92% 100%, 90% 99%, 88% 100%, 86% 99%, 84% 100%, 82% 99%, 80% 100%, 78% 99%, 76% 100%, 74% 99%, 72% 100%, 70% 99%, 68% 100%, 66% 99%, 64% 100%, 62% 99%, 60% 100%, 58% 99%, 56% 100%, 54% 99%, 52% 100%, 50% 99%, 48% 100%, 46% 99%, 44% 100%, 42% 99%, 40% 100%, 38% 99%, 36% 100%, 34% 99%, 32% 100%, 30% 99%, 28% 100%, 26% 99%, 24% 100%, 22% 99%, 20% 100%, 18% 99%, 16% 100%, 14% 99%, 12% 100%, 10% 99%, 8% 100%, 6% 99%, 4% 100%, 2% 99%, 0% 100%);
+    }
+    .rotate-random:nth-child(odd) { transform: rotate(-1deg); }
+    .rotate-random:nth-child(even) { transform: rotate(1deg); }
+    .nav-dot::before {
+        content: "•";
+        color: #D35400;margin-right: 0.25rem;
+        font-size: 1.5em;
+        line-height: 0.5;
+        vertical-align: middle;
+    }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-ink dark:text-text-ink-light font-sketch transition-colors duration-300 min-h-screen relative overflow-x-hidden">
+<div class="fixed inset-0 pointer-events-none opacity-40 dark:opacity-20 z-0 bg-paper-texture dark:bg-paper-texture-dark bg-repeat"></div>
+<div class="absolute top-[-50px] right-[-50px] w-96 h-96 rounded-full border-[20px] border-amber-900/10 dark:border-amber-100/5 blur-sm z-0 pointer-events-none transform rotate-45 scale-150"></div>
+<div class="relative z-10 container mx-auto px-4 max-w-6xl py-8">
+    <nav class="flex justify-center items-center mb-12 relative">
+        <div class="absolute top-0 w-full border-t-2 border-dashed border-gray-300 dark:border-gray-700 opacity-50"></div>
+        <ul class="flex flex-wrap justify-center space-x-6 md:space-x-12 pt-4 pb-2 text-2xl md:text-3xl font-grunge tracking-tighter">
+            <li><a class="nav-dot hover:text-primary transition-colors text-gray-800 dark:text-gray-200 font-bold" href="#">home page</a></li>
+            <li><a class="nav-dot hover:text-primary transition-colors text-gray-800 dark:text-gray-200 font-bold" href="#">about me</a></li>
+            <li><a class="nav-dot hover:text-primary transition-colors text-gray-800 dark:text-gray-200 font-bold" href="#">portfolio</a></li>
+            <li><a class="nav-dot hover:text-primary transition-colors text-gray-800 dark:text-gray-200 font-bold" href="#">services</a></li>
+            <li><a class="nav-dot hover:text-primary transition-colors text-gray-800 dark:text-gray-200 font-bold" href="#">contact</a></li>
+        </ul>
+        <div class="absolute bottom-0 w-full border-b-2 border-dashed border-red-300 dark:border-red-900 opacity-60"></div>
+    </nav>
+    <header class="flex flex-col md:flex-row items-center justify-between mb-16 px-4 md:px-12 relative">
+        <div class="flex flex-col items-center md:items-start mb-8 md:mb-0">
+            <div class="flex space-x-1 mb-2">
+                <div class="w-12 h-16 bg-secondary dark:bg-green-700 opacity-80 transform -skew-y-3 border-2 border-gray-600 dark:border-gray-400"></div>
+                <div class="w-12 h-16 bg-primary opacity-80 transform skew-y-2 border-2 border-gray-600 dark:border-gray-400 -ml-2 z-10"></div>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-grunge text-gray-600 dark:text-gray-300 uppercase tracking-widest leading-none">William Matthews</h1>
+            <p class="text-xl text-secondary dark:text-green-400 font-hand font-bold tracking-widest uppercase mt-1">Creative Portfolio</p>
+        </div>
+        <div class="relative mt-6 md:mt-0 transform rotate-[-2deg]">
+            <div class="flex items-center text-red-500 dark:text-red-400 font-script text-3xl md:text-5xl">
+                <span class="mr-4 text-4xl opacity-50 transform rotate-45">✿</span>
+                <span class="border-b-2 border-red-400/50 pb-2">I love web design!</span>
+            </div>
+            <svg class="absolute -left-16 top-1/2 w-16 h-8 text-gray-400 dark:text-gray-600 transform -scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 100 50">
+                <path d="M0,25 Q50,0 100,25 L90,15 M100,25 L90,35" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+        </div>
+    </header>
+    <section class="relative border-2 border-dotted border-gray-400 dark:border-gray-600 p-4 mb-16 bg-white/40 dark:bg-black/20 backdrop-blur-sm rounded-sm">
+        <div class="absolute -left-3 top-1/2 transform -translate-y-1/2 text-red-500 dark:text-red-400 cursor-pointer hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-4xl">arrow_back_ios</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="bg-white dark:bg-gray-800 p-2 shadow-sketch rotate-random transition-transform hover:scale-105 duration-300">
+                <div class="h-48 overflow-hidden relative border border-gray-200 dark:border-gray-700">
+                    <img alt="Gourmet salmon dish" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADfFGNhXCCmC5tgBdzWZ9fLsvj-p9ZOxJQOH0c2WseNs1EtFxl_ibpouOt0ThKw8yDGTHpog_b_WFHUD5suGipoGqaGu7RGuFhv5ucZdZqN4-Nztz88uJhC_DRl-e8uEdOqoJHcCA0pp3wqhcn8o7WBChk7Uo-XnWDgWBsLAJ89u1NT2zEEqqEdjctW7citsOEC11wK2R6NyTVCmB_Zq09E6w8r-mNgiAPdifn28A8xXvl7gzEelYAY6ZnIJ5O2-ZnLZKm0-u-mqk"/>
+                    <div class="absolute top-0 left-0 w-full bg-white/90 dark:bg-gray-900/90 p-2 border-b border-dashed border-primary">
+                        <h3 class="text-primary font-grunge text-lg leading-tight">Luxury Restaurant</h3>
+                        <p class="text-[0.6rem] uppercase tracking-wider text-gray-500">The finest recipes</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-gray-800 p-2 shadow-sketch rotate-random transition-transform hover:scale-105 duration-300 relative z-10">
+                <div class="h-48 overflow-hidden relative border border-gray-200 dark:border-gray-700 group">
+                    <img alt="Art supplies paint brushes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsTKXSz2lBuAcw2p4j5Kst_RIwCg91MhrE02IuhkzpI_s-dgSk5Zs8UZlU-z3te2aDz3KQuXIouYgrGxfdZECmxU5Z5p3GGw1wHuDxbA_9sQu3I0pHMZiP1yLOjeBq8CGMBhA47d5n1v7nX2kg4OdBsELTdaNYD0BTw2uhWDlQkEL39qxPLaWLY4A7KXMPOvQWOMkIhVmksoBDDiSftiDjcP1Tz6Hq6G2cGp4iynaWgZwFZvnOApY6PEsT_AA8N9m7a3rR4E1AClI"/>
+                    <div class="absolute top-0 right-0 bg-black/80 text-white text-xs px-2 py-1 transform translate-x-2 -translate-y-1 rotate-3 font-mono">ONLINE EXHIBITION</div>
+                    <div class="absolute bottom-[-10px] right-[-10px] w-12 h-12 bg-red-500/80 rounded-full blur-md mix-blend-multiply dark:mix-blend-screen"></div>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-gray-800 p-2 shadow-sketch rotate-random transition-transform hover:scale-105 duration-300">
+                <div class="h-48 overflow-hidden relative border border-gray-200 dark:border-gray-700">
+                    <img alt="Dog looking at camera" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYAGXcA3LlRHNYABaCaM8MU1aI1BAdCkZk30-DTJFL0ePSsq9cYEXAXLDPbwKlrRePI_jcVc_NuMkxv2b7Blm9oAl2y9gKI3qcyI7liaq7Dx4xucUPPzJ_xBwLZzJ4brpkmcy7iStYAgvYd9EW_5BgqnYHW-1dFx4wMnVOo1iu_yGLePHQ0D4bVFI8yo6iCBJUZfgMRYH0qjQ4jwNcYToVrC01ARZD5-e8r6xQFdTY_k6BuJOXvyrWCqPRbDBvkQwzFb9uGYUj9Dw"/>
+                    <div class="absolute bottom-4 right-4 bg-secondary text-white px-3 py-1 text-sm font-hand font-bold shadow-md transform -rotate-2 hover:rotate-0 transition-transform cursor-pointer">
+                        VIEW PRESENTATION
+                    </div>
+                    <div class="absolute top-4 right-4 text-right">
+                        <h3 class="text-white drop-shadow-md font-sans font-bold text-lg leading-none">PERSONAL</h3>
+                        <p class="text-white drop-shadow-md text-xs">YOUR DOG'S SPECIAL</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute -right-3 top-1/2 transform -translate-y-1/2 text-red-500 dark:text-red-400 cursor-pointer hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-4xl">arrow_forward_ios</span>
+        </div>
+    </section>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-12 relative">
+        <div class="hidden md:block absolute left-1/3 top-0 bottom-0 border-r-2 border-dashed border-gray-300 dark:border-gray-700 h-full w-px"></div>
+        <div class="hidden md:block absolute right-1/3 top-0 bottom-0 border-r-2 border-dashed border-gray-300 dark:border-gray-700 h-full w-px"></div>
+        <article class="relative pl-2 pr-2">
+            <h2 class="text-3xl font-grunge text-gray-700 dark:text-gray-200 mb-4 flex items-center">
+                <span class="material-symbols-outlined mr-2 text-red-400 transform rotate-12">history_edu</span>
+                ABOUT
+            </h2>
+            <div class="bg-secondary/10 dark:bg-secondary/20 p-2 mb-4 border-l-4 border-secondary">
+                <p class="font-bold text-secondary dark:text-green-400 italic">
+                    Lorem ipsum dolor sit amet, lorem consectetuer adipiscing elit. Aenean augue pede.
+                </p>
+            </div>
+            <p class="text-sm leading-relaxed mb-4 text-gray-600 dark:text-gray-400 text-justify font-sketch text-lg">
+                Morbi volutpat leo in ligula. Integer vel magna. Quisque ut magna et nisi bibendum sagittis. Fusce elit ligula, sodales sit amet, tincidunt in, ullamcorper condimentum, lectus. Aliquam ut massa bibendum sagittis.
+            </p>
+            <a class="inline-flex items-center font-grunge text-gray-800 dark:text-gray-200 group" href="#">
+                <span class="w-4 h-4 bg-yellow-400 mr-2 border border-gray-400 group-hover:bg-yellow-300 transition-colors"></span>
+                <span class="border-b border-transparent group-hover:border-gray-800 dark:group-hover:border-gray-200">more</span>
+            </a>
+        </article>
+        <article class="relative pl-2 pr-2">
+            <h2 class="text-3xl font-grunge text-gray-700 dark:text-gray-200 mb-4 flex items-center">
+                <span class="material-symbols-outlined mr-2 text-yellow-500 transform -rotate-12">visibility</span>
+                VISION
+            </h2>
+            <div class="mb-4">
+                <p class="font-bold text-gray-500 dark:text-gray-400 border-b-2 border-dotted border-gray-300 dark:border-gray-600 pb-2 mb-3">
+                    Fusce interdum. Maecenas eu elit sed nulla dignissim interdum. Sed laoreet.
+                </p>
+            </div>
+            <ul class="space-y-2 text-gray-600 dark:text-gray-400 font-sketch text-lg">
+                <li class="flex items-start">
+                    <span class="text-primary mr-2 text-xs mt-1">●</span>
+                    Nam justo augue, dictum a, hen
+                </li>
+                <li class="flex items-start">
+                    <span class="text-primary mr-2 text-xs mt-1">●</span>
+                    drerit in, ultricies in, leo. Nullam
+                </li>
+                <li class="flex items-start">
+                    <span class="text-primary mr-2 text-xs mt-1">●</span>
+                    eleifend. Duis tempor ipsum vitae
+                </li>
+                <li class="flex items-start">
+                    <span class="text-primary mr-2 text-xs mt-1">●</span>
+                    diam. Curabitur felis dui, bibendum
+                </li>
+                <li class="flex items-start">
+                    <span class="text-primary mr-2 text-xs mt-1">●</span>
+                    vitae, luctus quis, volutpat sed, orci
+                </li>
+                <li class="flex items-start">
+                    <span class="text-primary mr-2 text-xs mt-1">●</span>
+                    Cras lorem duis tempor ipsum
+                </li>
+            </ul>
+        </article>
+        <article class="relative pl-2 pr-2">
+            <h2 class="text-3xl font-grunge text-gray-700 dark:text-gray-200 mb-4 flex items-center">
+                <span class="material-symbols-outlined mr-2 text-primary transform rotate-6">newspaper</span>
+                NEWS
+            </h2>
+            <div class="mb-6 relative">
+                <span class="absolute -left-2 -top-2 w-full h-full border border-gray-200 dark:border-gray-700 bg-white/50 dark:bg-black/20 -z-10 transform rotate-1"></span>
+                <div class="bg-green-100 dark:bg-green-900/30 px-2 py-1 inline-block text-sm font-mono border border-green-200 dark:border-green-800 mb-2">
+                    25.03.2011
+                </div>
+                <p class="text-sm font-sketch text-lg leading-snug text-gray-600 dark:text-gray-400">
+                    Morbi volutpat leo in ligula. Integer vel magna. Quisque ut magna et nisi bibendum sagittis.
+                </p>
+            </div>
+            <div class="mb-4 relative">
+                <div class="bg-green-100 dark:bg-green-900/30 px-2 py-1 inline-block text-sm font-mono border border-green-200 dark:border-green-800 mb-2">
+                    25.03.2011
+                </div>
+                <p class="text-sm font-sketch text-lg leading-snug text-gray-600 dark:text-gray-400">
+                    Nam eu nulla. Donec lobortis purus vel urna. Nunc laoreet lacinia nunc. In volutpat sodales ipsum.
+                </p>
+            </div>
+            <a class="inline-flex items-center font-grunge text-gray-800 dark:text-gray-200 group mb-8" href="#">
+                <span class="w-4 h-4 bg-yellow-400 mr-2 border border-gray-400 group-hover:bg-yellow-300 transition-colors"></span>
+                <span class="border-b border-transparent group-hover:border-gray-800 dark:group-hover:border-gray-200">more</span>
+            </a>
+            <div class="absolute bottom-0 right-0 transform translate-x-4 translate-y-4 opacity-70">
+                <span class="material-symbols-outlined text-5xl text-gray-600 dark:text-gray-400 transform -rotate-12">content_cut</span>
+            </div>
+        </article>
+    </div>
+    <footer class="pt-6 relative">
+        <div class="absolute top-0 w-full border-t-2 border-dashed border-red-300 dark:border-red-900"></div>
+        <div class="flex flex-col md:flex-row justify-between items-end">
+            <div class="text-xs text-gray-500 dark:text-gray-400 font-mono space-y-1">
+                <div class="space-x-2">
+                    <a class="hover:underline" href="#">home page</a> |
+                    <a class="hover:underline" href="#">about me</a> |
+                    <a class="hover:underline" href="#">portfolio</a> |
+                    <a class="hover:underline" href="#">services</a> |
+                    <a class="hover:underline" href="#">contact</a>
+                </div>
+                <p>Copyright 2011 © William Matthews. All rights reserved</p>
+            </div>
+            <div class="mt-4 md:mt-0 flex items-center">
+                <span class="font-script text-xl text-gray-400 dark:text-gray-500 mr-4 transform -rotate-3">follow me</span>
+                <div class="flex space-x-2">
+                    <a class="w-8 h-8 bg-orange-400 rounded-md flex items-center justify-center text-white hover:bg-orange-500 transition-colors shadow-sm" href="#">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+                    </a>
+                    <a class="w-8 h-8 bg-blue-600 rounded-md flex items-center justify-center text-white hover:bg-blue-700 transition-colors shadow-sm" href="#">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+                    </a>
+                    <a class="w-8 h-8 bg-blue-400 rounded-md flex items-center justify-center text-white hover:bg-blue-500 transition-colors shadow-sm" href="#">
+                        <span class="font-bold font-serif text-xl italic">t</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+</body></html>
+
+</body>
+</html>

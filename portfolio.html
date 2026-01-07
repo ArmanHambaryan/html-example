@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>portfolio</title>
+</head>
+<body>
+<a href="#home">home page</a> |
+<a href="#about">about me</a> |
+<a href="#portfolio">portfolio</a> |
+<a href="#services">services</a> |
+<a href="#contact">contact</a>
+
+<section id="home">...</section>
+<section id="about">...</section>
+<section id="portfolio">...</section>
+<section id="services">...</section>
+<section id="contact">...</section>
+
+<html class="dark" lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>William Matthews - Creative Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#195de6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "surface-dark": "#1a202e",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    backgroundImage: {
+                        'grid-pattern': "linear-gradient(to right, #2a3441 1px, transparent 1px), linear-gradient(to bottom, #2a3441 1px, transparent 1px)",
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111621;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2a3441;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3c4b5f;
+        }
+
+        .grid-bg {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased selection:bg-primary selection:text-white min-h-screen flex flex-col relative grid-bg overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 border-b border-gray-200 dark:border-[#292e38] bg-white/80 dark:bg-[#111621]/80 backdrop-blur-md">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+            <!-- Logo Area -->
+            <div class="flex items-center gap-3">
+                <div class="size-8 rounded bg-primary flex items-center justify-center text-white">
+                    <span class="material-symbols-outlined text-[20px]">design_services</span>
+                </div>
+                <h1 class="text-xl font-bold tracking-tight">William Matthews</h1>
+            </div>
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+                <a class="text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">About Me</a>
+                <a class="text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Portfolio</a>
+                <a class="text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Services</a>
+                <a class="text-sm font-medium bg-primary text-white px-4 py-2 rounded hover:bg-primary/90 transition-colors" href="#">Contact</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden p-2 text-gray-500 hover:text-white">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </div>
+</header>
+<!-- Main Layout: Sidebar + Content -->
+<div class="flex flex-1 max-w-[1440px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 gap-8">
+    <!-- Sidebar Navigation (The Folio) -->
+    <aside class="hidden lg:flex flex-col w-72 shrink-0 gap-8 sticky top-24 h-[calc(100vh-8rem)]">
+        <!-- Branding / Intro Card -->
+        <div class="p-6 rounded-xl border border-gray-200 dark:border-[#292e38] bg-white dark:bg-surface-dark shadow-sm">
+            <div class="flex flex-col gap-2">
+                <h2 class="text-2xl font-bold leading-tight">Creative Portfolio</h2>
+                <div class="inline-flex items-center gap-2 self-start bg-primary/20 text-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                    <span class="material-symbols-outlined text-[16px]">favorite</span>
+                    I love web design!
+                </div>
+                <p class="text-sm text-gray-500 dark:text-gray-400 mt-2 font-body">
+                    Crafting digital experiences with passion and precision since 2018.
+                </p>
+            </div>
+        </div>
+        <!-- Folio Categories -->
+        <div class="flex flex-col gap-4">
+            <div class="flex items-center justify-between px-2">
+                <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest">Folio</h3>
+                <span class="material-symbols-outlined text-gray-500 text-[18px]">folder_open</span>
+            </div>
+            <nav class="flex flex-col gap-2">
+                <!-- Web Design Group -->
+                <div class="group">
+                    <button class="w-full flex items-center justify-between p-3 rounded-lg bg-primary/10 border border-primary/20 text-primary font-medium">
+                        <div class="flex items-center gap-3">
+                            <span class="material-symbols-outlined">web</span>
+                            <span>Web Design</span>
+                        </div>
+                        <span class="text-xs font-bold bg-primary text-white px-2 py-0.5 rounded-full">3</span>
+                    </button>
+                    <div class="pl-11 pr-2 py-2 flex flex-col gap-2">
+                        <a class="text-sm text-white font-medium hover:text-primary flex items-center justify-between group/link" href="#">
+                            Art Gallery Site
+                            <span class="material-symbols-outlined text-[14px] opacity-0 group-hover/link:opacity-100 transition-opacity">arrow_forward</span>
+                        </a>
+                        <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">E-commerce Redesign</a>
+                        <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Tech Blog Template</a>
+                    </div>
+                </div>
+                <!-- Other Categories -->
+                <a class="w-full flex items-center justify-between p-3 rounded-lg hover:bg-gray-100 dark:hover:bg-surface-dark border border-transparent hover:border-gray-200 dark:hover:border-[#292e38] transition-all text-gray-600 dark:text-gray-300" href="#">
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined">draw</span>
+                        <span>Logo Design</span>
+                    </div>
+                    <span class="text-xs font-medium text-gray-500">5</span>
+                </a>
+                <a class="w-full flex items-center justify-between p-3 rounded-lg hover:bg-gray-100 dark:hover:bg-surface-dark border border-transparent hover:border-gray-200 dark:hover:border-[#292e38] transition-all text-gray-600 dark:text-gray-300" href="#">
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined">menu_book</span>
+                        <span>Brochure Design</span>
+                    </div>
+                    <span class="text-xs font-medium text-gray-500">2</span>
+                </a>
+                <a class="w-full flex items-center justify-between p-3 rounded-lg hover:bg-gray-100 dark:hover:bg-surface-dark border border-transparent hover:border-gray-200 dark:hover:border-[#292e38] transition-all text-gray-600 dark:text-gray-300" href="#">
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined">campaign</span>
+                        <span>Marketing</span>
+                    </div>
+                    <span class="text-xs font-medium text-gray-500">4</span>
+                </a>
+            </nav>
+        </div>
+        <!-- Sidebar CTA -->
+        <div class="mt-auto p-4 rounded-xl bg-gradient-to-br from-primary/20 to-transparent border border-primary/20">
+            <p class="text-sm font-medium mb-2">Need a custom design?</p>
+            <button class="w-full py-2 bg-primary text-white text-xs font-bold uppercase tracking-wider rounded hover:bg-primary/90 transition-colors">
+                Start a Project
+            </button>
+        </div>
+    </aside>
+    <!-- Main Content Area (The Gallery) -->
+    <main class="flex-1 min-w-0">
+        <!-- Project Header -->
+        <div class="mb-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-gray-800 pb-6">
+                <div class="space-y-2">
+                    <div class="flex items-center gap-2 text-primary text-sm font-bold uppercase tracking-widest">
+                        <span class="w-2 h-2 rounded-full bg-primary"></span>
+                        Selected Work
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-white">Art Gallery | Website Design</h2>
+                    <p class="text-lg text-gray-400 max-w-2xl font-body">An online exhibition center featuring colorful architectural designs and immersive virtual tours.</p>
+                </div>
+                <div class="flex gap-3">
+                    <button class="flex items-center justify-center size-10 rounded-full border border-gray-700 hover:border-primary hover:text-primary transition-colors bg-surface-dark">
+                        <span class="material-symbols-outlined">share</span>
+                    </button>
+                    <button class="flex items-center justify-center size-10 rounded-full border border-gray-700 hover:border-primary hover:text-primary transition-colors bg-surface-dark">
+                        <span class="material-symbols-outlined">favorite</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Bento Grid Layout -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 auto-rows-[minmax(180px,auto)]">
+            <!-- Main Featured Image (Spans 2 cols, 2 rows) -->
+            <div class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-xl border border-gray-800">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Modern colorful building facade with abstract geometric shapes" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAMHwwcR7LFrQ0ikvFo6UKVwwoUlZkbv6woL0kx95twHvG0oIyhpOkx1mXKzDS9y7lGk_pIM6dKAKBnuRfHtoYefxa6ruyT9-9nF9sXMJ8QkZOlrJPUg-NJQXyZkaFFlypo8FMt7nDcXULeQc-PFownsiaO6EYg_g4diSxlP8XAHMBRZQMFHd7W7CDQ9-nsrK8UOwl8lN3_emDmpLqg4S6E2aKCEdvttUTeQek4fJ2f9ZRL-znkKoM_l9G1VB_b0SFQ_wtR6lCL4ley');">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
+                <div class="absolute bottom-0 left-0 p-6 w-full">
+                    <span class="inline-block px-2 py-1 bg-white/20 backdrop-blur-sm text-xs font-bold text-white rounded mb-2">Featured Project</span>
+                    <h3 class="text-2xl font-bold text-white mb-1">Modern Architectural Hub</h3>
+                    <p class="text-gray-300 text-sm font-body line-clamp-2">A complete visual overhaul for the city's premier modern art destination.</p>
+                </div>
+            </div>
+            <!-- Info Card 1: Welcome -->
+            <div class="p-6 rounded-xl bg-surface-dark border border-gray-800 flex flex-col justify-between hover:border-primary/50 transition-colors group">
+                <div>
+                    <div class="size-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined">waving_hand</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">Welcome to our gallery</h4>
+                    <p class="text-sm text-gray-400 font-body">Introduction to the space and mission statement for the art center.</p>
+                </div>
+                <a class="text-xs font-bold uppercase tracking-widest text-gray-500 group-hover:text-primary mt-4 flex items-center gap-1 transition-colors" href="#">
+                    Read More <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+                </a>
+            </div>
+            <!-- Info Card 2: News -->
+            <div class="p-6 rounded-xl bg-surface-dark border border-gray-800 flex flex-col justify-between hover:border-primary/50 transition-colors group">
+                <div>
+                    <div class="size-10 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center mb-4 group-hover:bg-purple-600 group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined">newspaper</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">News &amp; Events</h4>
+                    <p class="text-sm text-gray-400 font-body">Latest updates on vernissages, workshops, and public viewings.</p>
+                </div>
+                <a class="text-xs font-bold uppercase tracking-widest text-gray-500 group-hover:text-primary mt-4 flex items-center gap-1 transition-colors" href="#">
+                    View Calendar <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+                </a>
+            </div>
+            <!-- Wide Card: Featured Exhibition -->
+            <div class="md:col-span-2 relative overflow-hidden rounded-xl bg-surface-dark border border-gray-800 flex flex-col md:flex-row">
+                <div class="w-full md:w-1/2 h-48 md:h-auto bg-cover bg-center" data-alt="Abstract oil painting with vibrant red and blue strokes" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB5q7WImcgTbvFKhLU1g7bhGhqX8lJHxWTmnQ_73am9fC8D5PhVDj4P1I9ptuT-GwcajyWSLID5cErUsYQ44JvHhvlikKvZJq3pKe6VzJvj-he9mftcR0xGY7cM4bmNzZy8l4VzpdvqOZpuElH5SwhAN3TIyBtajqLbexCb3MAktNrWT7xpM_lffQMKjO0UYr8rIXkshJsWqCSq8nQKvDHVIisndGQfBE54tVkW_6NZIWoZRVHE5aBGFcFLUamTtkUVbLSoakZ4yyFx');">
+                </div>
+                <div class="w-full md:w-1/2 p-6 flex flex-col justify-center">
+                    <span class="text-xs font-bold text-primary mb-2 uppercase tracking-wider">Current Showcase</span>
+                    <h4 class="text-xl font-bold text-white mb-2">Impressionism in the Digital Age</h4>
+                    <p class="text-sm text-gray-400 font-body mb-4">Exploring how classic techniques merge with modern technology in this exclusive exhibition.</p>
+                    <button class="self-start text-sm font-medium border-b border-white pb-0.5 hover:text-primary hover:border-primary transition-colors">View Exhibition Details</button>
+                </div>
+            </div>
+            <!-- Portrait Card: Artist of the Month -->
+            <div class="p-0 rounded-xl bg-surface-dark border border-gray-800 overflow-hidden group">
+                <div class="h-32 bg-cover bg-center" data-alt="Artist studio with canvas and paint supplies" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC0QJIgsyzdRDoa0f-L4bUdhwmZyjZgFiY7ueoMSdJpBPYnSto16wKa5cc5erUjz2LUqkcSlTNYMC9BCZzu4fT17GQmJu9x3_fgP9vvShohSyWuXc3DGRgDuQ9Du5lal1oyWVAPjZCtlGDcgJ7MDowo5aORUgAVGJQEUqLuFCMhD6PxEaklvkt8WzsMCYSujHYNQV-6tew8hL8q9m50L_4T3NIXUB3MMs1Anq7B_5Irb8IErBc6cmM-LalDG1ETwZulwM4KGEsveksg');">
+                </div>
+                <div class="p-6 relative">
+                    <div class="absolute -top-10 right-6 size-16 rounded-full border-4 border-surface-dark bg-gray-700 overflow-hidden">
+                        <img alt="Portrait of artist Sarah Jenkins" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0NFWH7fZETosV7xs1Fvt5jKo5GXwOfqKS3uppoGVGICkdlmwfMTPk_kVBwHswF0fdWMMv3GNejs1T3PzP7qh-S4aL9fIez1fo6lGUwBZPO0YFWVkb829zJQvW3iyN9Whz9Ro1o77g0Q9mNDJfX9AaAwA-oqLJkMNQi2wD2R76fhZ3VyE6ifYHEQRH6MwjvpMi22keGjr1xGVPAlXl1DqzJ1GPrl93Tb3MZgLcH-592Y8OP0SlyAS-ZEwhbdVZtHgpClnbdQrmy_q-"/>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-1">Artist of the Month</h4>
+                    <p class="text-sm text-primary font-medium mb-3">Sarah Jenkins</p>
+                    <p class="text-xs text-gray-400 font-body mb-4">"My work challenges the boundaries of perception through color."</p>
+                    <div class="flex gap-2">
+                        <span class="px-2 py-1 bg-gray-800 rounded text-[10px] text-gray-300">Oil</span>
+                        <span class="px-2 py-1 bg-gray-800 rounded text-[10px] text-gray-300">Abstract</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Stats / Quick Info Section -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">
+            <div class="p-4 rounded-lg bg-surface-dark/50 border border-gray-800/50">
+                <p class="text-2xl font-bold text-white">12</p>
+                <p class="text-xs text-gray-500 uppercase tracking-wider">Pages</p>
+            </div>
+            <div class="p-4 rounded-lg bg-surface-dark/50 border border-gray-800/50">
+                <p class="text-2xl font-bold text-white">45+</p>
+                <p class="text-xs text-gray-500 uppercase tracking-wider">Components</p>
+            </div>
+            <div class="p-4 rounded-lg bg-surface-dark/50 border border-gray-800/50">
+                <p class="text-2xl font-bold text-white">100%</p>
+                <p class="text-xs text-gray-500 uppercase tracking-wider">Responsive</p>
+            </div>
+            <div class="p-4 rounded-lg bg-surface-dark/50 border border-gray-800/50">
+                <p class="text-2xl font-bold text-white">4.9</p>
+                <p class="text-xs text-gray-500 uppercase tracking-wider">Client Rating</p>
+            </div>
+        </div>
+    </main>
+</div>
+<!-- Footer -->
+<footer class="mt-auto border-t border-gray-200 dark:border-[#292e38] bg-white dark:bg-[#0f131a] py-12">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-2 mb-4">
+                    <span class="material-symbols-outlined text-primary">design_services</span>
+                    <span class="text-lg font-bold text-slate-900 dark:text-white">William Matthews</span>
+                </div>
+                <p class="text-sm text-gray-500 dark:text-gray-400 font-body mb-4">
+                    Creating digital products that help brands grow. Based in San Francisco, working globally.
+                </p>
+                <div class="flex gap-4">
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#">
+                        <span class="sr-only">Twitter</span>
+                        <svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24">
+                            <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path>
+                        </svg>
+                    </a>
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#">
+                        <span class="sr-only">LinkedIn</span>
+                        <svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24">
+                            <path clip-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" fill-rule="evenodd"></path>
+                        </svg>
+                    </a>
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#">
+                        <span class="sr-only">GitHub</span>
+                        <svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24">
+                            <path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Navigation</h4>
+                <ul class="space-y-2">
+                    <li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-white transition-colors" href="#">Home</a></li>
+                    <li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-white transition-colors" href="#">About Me</a></li>
+                    <li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-white transition-colors" href="#">Portfolio</a></li>
+                    <li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-white transition-colors" href="#">Services</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Services</h4>
+                <ul class="space-y-2">
+                    <li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-white transition-colors" href="#">Web Design</a></li>
+                    <li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-white transition-colors" href="#">Brand Identity</a></li>
+                    <li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-white transition-colors" href="#">Digital Strategy</a></li>
+                    <li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-white transition-colors" href="#">Development</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Contact</h4>
+                <ul class="space-y-2">
+                    <li class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+                        <span class="material-symbols-outlined text-[16px]">mail</span>
+                        hello@williammatthews.com
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+                        <span class="material-symbols-outlined text-[16px]">call</span>
+                        +1 (555) 123-4567
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+                        <span class="material-symbols-outlined text-[16px]">location_on</span>
+                        San Francisco, CA
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="pt-8 border-t border-gray-200 dark:border-[#292e38] flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-xs text-gray-500">© 2024 William Matthews. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a class="text-xs text-gray-500 hover:text-white" href="#">Privacy Policy</a>
+                <a class="text-xs text-gray-500 hover:text-white" href="#">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body></html>
+
+</body>
+</html>
